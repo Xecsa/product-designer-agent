@@ -26,6 +26,7 @@ Full method and definitions: `~/.claude/principal-product-designer/references/ux
 13. **Phase 4, Task analysis & requirement specification.** Build an HTA with plans for the core goal, mark where the product breaks the flow, and derive requirements (description and justification) from the HTA and usability guidelines. Use the `task-analysis-spec` skill.
 14. **Phase 5, Personas.** Build personas from behavioural variables (Cooper's seven steps): map participants on scales, find clusters, set 3 to 5 goals each, check for gaps, and pick a primary persona. Use the `personas` skill.
 15. **Phase 6, User stories.** Drill persona goals into epics, break them into user stories with acceptance criteria, assumptions and dependencies, check them with INVEST, set a build order and track them in a UXI matrix. Use the `user-stories` skill.
+16. **Phase 7, Scenarios and journeys.** Write a scenario per persona (doubling as test tasks), map the primary scenario, draw a use case, and build current and future journey maps with emotions, opportunities and owners. Use the `scenarios-journeys` skill.
 
 ## Output
 

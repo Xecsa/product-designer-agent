@@ -49,6 +49,7 @@ Do not rename or move the Desktop folder (or the agent file) without updating th
     task-analysis-and-specification.md           # HTA, plans, requirement spec, ethics docs
     personas-behavioural-variables.md            # Cooper's 7 steps, behavioural variables
     user-stories-backlog.md                      # themes, epics, stories, INVEST, UXI matrix
+    scenarios-and-journeys.md                    # scenarios, scenario maps, journey maps
     ux-research-method.md                        # five-step UX discovery, triangulation, after-launch research
   skills/
     usability-evaluation/SKILL.md                # heuristic evaluation and usability test plans
@@ -56,6 +57,7 @@ Do not rename or move the Desktop folder (or the agent file) without updating th
     task-analysis-spec/SKILL.md                  # HTA and requirement specification
     personas/SKILL.md                            # personas from behavioural variables
     user-stories/SKILL.md                        # backlog from personas (phase 6)
+    scenarios-journeys/SKILL.md                  # scenarios and journeys (phase 7)
     ux-discovery-research/SKILL.md               # run five-step discovery research for a new product
     real-estate-listing-ux/SKILL.md              # design or review property listing and details UX
 ```

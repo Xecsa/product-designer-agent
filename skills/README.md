@@ -9,6 +9,7 @@
 | `task-analysis-spec` | HTA with plans and requirement specification (phase 4) |
 | `personas` | Personas from behavioural variables (phase 5) |
 | `user-stories` | Themes, epics, user stories, INVEST and UXI matrix (phase 6) |
+| `scenarios-journeys` | Scenarios, scenario maps, use cases and journey maps (phase 7) |
 | `ux-discovery-research` | Five-step UX discovery research (UX, factors, understanding use, sources, what to look for) with triangulation |
 | `real-estate-listing-ux` | Property search, listing cards, details pages, enquiry flows for brokerage and portal sites |
 
