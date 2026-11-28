@@ -25,6 +25,7 @@ Full method and definitions: `~/.claude/principal-product-designer/references/ux
 12. **Phase 3, User research & requirements gathering.** Turn analytics and desk findings into goals with hypotheses, a balanced method mix and a triangulation matrix, then write requirements v0.1 (functional, data, user, usability, environmental) with source tags, MoSCoW priority and fit criteria. Use the `requirements-gathering` skill.
 13. **Phase 4, Task analysis & requirement specification.** Build an HTA with plans for the core goal, mark where the product breaks the flow, and derive requirements (description and justification) from the HTA and usability guidelines. Use the `task-analysis-spec` skill.
 14. **Phase 5, Personas.** Build personas from behavioural variables (Cooper's seven steps): map participants on scales, find clusters, set 3 to 5 goals each, check for gaps, and pick a primary persona. Use the `personas` skill.
+15. **Phase 6, User stories.** Drill persona goals into epics, break them into user stories with acceptance criteria, assumptions and dependencies, check them with INVEST, set a build order and track them in a UXI matrix. Use the `user-stories` skill.
 
 ## Output
 
