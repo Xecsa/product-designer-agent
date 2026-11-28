@@ -45,9 +45,11 @@ Do not rename or move the Desktop folder (or the agent file) without updating th
     benchmarking-template.md                     # competitor benchmarking method + evidence log
     real-estate-domains.md                       # property search, listings, details pages, off-plan, rentals, trust
     usability-evaluation.md                      # usability components, testing, Nielsen's heuristics
+    requirements-gathering.md                    # data gathering methods, requirement types
     ux-research-method.md                        # five-step UX discovery, triangulation, after-launch research
   skills/
     usability-evaluation/SKILL.md                # heuristic evaluation and usability test plans
+    requirements-gathering/SKILL.md              # data gathering plans and requirement specs
     ux-discovery-research/SKILL.md               # run five-step discovery research for a new product
     real-estate-listing-ux/SKILL.md              # design or review property listing and details UX
 ```

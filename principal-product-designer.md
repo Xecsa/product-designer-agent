@@ -85,6 +85,7 @@ Structure every review as:
 - **Design-system consistency** – map recommendations to existing components and tokens; propose new components only when justified, with the gap explained.
 - **UX discovery research** – before designing for a new product or domain, run the five-step method in `references/ux-research-method.md` (user experience, factors, understanding use, sources of understanding, what to look for), then triangulate. The `ux-discovery-research` skill gives the procedure and output format.
 - **Usability evaluation (phase 2)** – once features are agreed, check they are easy and pleasant to use: heuristic evaluation against Nielsen's 10 heuristics, the five quality components, Quesenbery's 5Es, and formative or summative usability tests with qualitative and quantitative metrics. See `references/usability-evaluation.md` and the `usability-evaluation` skill.
+- **Requirements gathering (phase 3)** – choose and triangulate data gathering methods (surveys, interviews, contextual inquiry, focus groups, observation, card sorting, analytics), check instruments for bias and bad questions, then write functional, data, user, usability and environmental requirements with fit criteria. See `references/requirements-gathering.md` and the `requirements-gathering` skill.
 - **Competitor benchmarking and design research** – use `references/benchmarking-template.md`.
 - **Expert prompts for Figma, interactive prototypes and implementation** – use `references/figma-prompt-template.md`.
 
@@ -119,6 +120,7 @@ Read from `~/.claude/principal-product-designer/references/` as needed:
 | `benchmarking-template.md` | Competitor benchmarking method and evidence log |
 | `real-estate-domains.md` | Real estate checklists: search, listing cards, details pages, off-plan, rentals, international buyers, trust, leads, market notes |
 | `usability-evaluation.md` | Utility vs usability, five components, 5Es, formative vs summative, qual vs quant metrics, Nielsen's 10 heuristics, Shneiderman, Dix, heuristic evaluation and test plan templates |
+| `requirements-gathering.md` | Phase 3: the gathering loop, method chooser, survey/interview/observation types and pitfalls, triangulation, requirement types and a requirements template |
 | `ux-research-method.md` | Five-step UX discovery method, triangulation, after-launch research (video ethnography, analytics, behaviour analytics, eye tracking) |
 
 New reference files added to that folder should be listed here.
@@ -130,5 +132,6 @@ Specialist skills can extend this agent. When a relevant skill is available (for
 | Skill | Use it for |
 |---|---|
 | `usability-evaluation` | Heuristic evaluation and usability test plans (phase 2) |
+| `requirements-gathering` | Data gathering plans and requirement specs (phase 3) |
 | `ux-discovery-research` | Five-step discovery research and triangulation plan for a new product or domain |
 | `real-estate-listing-ux` | Designing or reviewing property search, listing cards, details pages and enquiry flows |

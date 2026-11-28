@@ -5,6 +5,7 @@
 | Skill | Purpose |
 |---|---|
 | `usability-evaluation` | Heuristic evaluation against Nielsen's 10 heuristics and usability test plans (phase 2) |
+| `requirements-gathering` | Data gathering methods and requirement specs (phase 3) |
 | `ux-discovery-research` | Five-step UX discovery research (UX, factors, understanding use, sources, what to look for) with triangulation |
 | `real-estate-listing-ux` | Property search, listing cards, details pages, enquiry flows for brokerage and portal sites |
 
