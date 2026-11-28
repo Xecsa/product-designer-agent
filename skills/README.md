@@ -1,6 +1,15 @@
 # Specialist skills for the Principal Product Designer
 
-No specialist skills are installed yet. Ideas for future skills:
+## Installed skills
+
+| Skill | Purpose |
+|---|---|
+| `ux-discovery-research` | Five-step UX discovery research (UX, factors, understanding use, sources, what to look for) with triangulation |
+| `real-estate-listing-ux` | Property search, listing cards, details pages, enquiry flows for brokerage and portal sites |
+
+`install.sh` links each of these into `~/.claude/skills/`. Run it again after pulling.
+
+## Ideas for future skills
 
 | Skill | Purpose |
 |---|---|
@@ -12,7 +21,7 @@ No specialist skills are installed yet. Ideas for future skills:
 
 ## How to add one
 
-1. Create `~/.claude/skills/<skill-name>/SKILL.md`:
+1. Create `skills/<skill-name>/SKILL.md` in this repo (then run `install.sh`), or directly at `~/.claude/skills/<skill-name>/SKILL.md`:
 
    ```markdown
    ---
