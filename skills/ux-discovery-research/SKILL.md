@@ -22,6 +22,7 @@ Full method and definitions: `~/.claude/principal-product-designer/references/ux
 9. **Triangulation plan.** For the riskiest assumptions, name at least two methods that will confirm or refute each.
 10. **Implications.** Hypotheses for the core screens (as content hierarchy, not visual design), a search-first information architecture, next steps, research deliverables and open questions for the client.
 11. **Phase 2, Usability.** Once features are agreed, test whether they are easy and pleasant to use (Nielsen: useful vs usable; learnability, efficiency, memorability, errors, satisfaction).
+12. **Phase 3, User research & requirements gathering.** Turn analytics and desk findings into goals with hypotheses, a balanced method mix and a triangulation matrix, then write requirements v0.1 (functional, data, user, usability, environmental) with source tags, MoSCoW priority and fit criteria. Use the `requirements-gathering` skill.
 
 ## Output
 

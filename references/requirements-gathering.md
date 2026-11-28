@@ -62,3 +62,11 @@ Use more than one technique and pick ones that balance each other: quantitative 
 | F-01 | Functional | A visitor can contact the listing agent from the property page in one step | Analytics: 1 visit went property→contact [Verified]; interviews [Assumption] | Must | 80% of test users find it in <10 s |
 | D-01 | Data | Each listing shows price (AED), size (sq ft), status and last-updated date | Competitor review | Must | 100% of live listings pass a data check |
 | E-01 | Environmental (physical) | Property pages are readable on a phone in bright sun | Observation [Assumption] | Should | WCAG 2.2 AA contrast |
+
+## Worked example: Wealth House phase 3 (Nov 2026)
+
+- Goals came straight from the analytics baseline: one-page visits (73%), no enquiries (1 property→contact visit, 0 form sends), trust from visitors abroad (47%), how homes are grouped (Buy/Rent pages only 9%). Each goal has a hypothesis.
+- Method mix: analytics (done) + survey (30 to 50+) + semi-structured interviews (6 to 9, split by persona) + contextual inquiry (3 to 4, plus 1 agent) + staff group session (a group interview if there are fewer than 6 staff) + open card sort (~15) + competitor tasks (5).
+- A triangulation matrix (goal × method, main vs supporting source) shows that every goal has at least two methods.
+- Requirements v0.1 follow the ID / requirement / source with tag / MoSCoW / fit-criterion layout, grouped as functional, data, user, usability, environmental. Flag conflicts (full media vs mobile speed) and propose a resolution.
+- Fit criteria become the tasks for the next usability test.
