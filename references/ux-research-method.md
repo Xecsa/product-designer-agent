@@ -77,7 +77,7 @@ Before interviews, read the product's own analytics (Google Analytics, Framer An
 Tag numbers [Verified] with the tool and date range; tag interpretations [Assumption] and the design responses [Recommendation]. Analytics shows *what*; pair it with interviews for *why*.
 
 ## Phase 2: Usability
-Usability is at the heart of UX: poor usability makes people abandon sites and costs businesses. Jakob Nielsen (Nielsen Norman Group): **useful** = utility, whether it provides the features you need; **usable** = how easy and pleasant those features are to use. "A wonderful interface to the wrong features will fail." Phase 1 (discovery) gets the right features; phase 2 tests whether they are easy and pleasant. NN/g's five quality components: learnability, efficiency, memorability, errors, satisfaction. Source: https://www.nngroup.com/articles/usability-101-introduction-to-usability/
+Usability is at the heart of UX: poor usability makes people abandon sites and costs businesses. Jakob Nielsen (Nielsen Norman Group): **useful** = utility, whether it provides the features you need; **usable** = how easy and pleasant those features are to use. "A wonderful interface to the wrong features will fail." Phase 1 (discovery) gets the right features; phase 2 tests whether they are easy and pleasant. NN/g's five quality components: learnability, efficiency, memorability, errors, satisfaction. Source: https://www.nngroup.com/articles/usability-101-introduction-to-usability/. Full phase-2 method: `usability-evaluation.md`.
 
 ## Triangulation
 Look at a finding from more than one perspective; use more than one data collection technique to cross-check validity.
