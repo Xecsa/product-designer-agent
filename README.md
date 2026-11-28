@@ -46,10 +46,12 @@ Do not rename or move the Desktop folder (or the agent file) without updating th
     real-estate-domains.md                       # property search, listings, details pages, off-plan, rentals, trust
     usability-evaluation.md                      # usability components, testing, Nielsen's heuristics
     requirements-gathering.md                    # data gathering methods, requirement types
+    task-analysis-and-specification.md           # HTA, plans, requirement spec, ethics docs
     ux-research-method.md                        # five-step UX discovery, triangulation, after-launch research
   skills/
     usability-evaluation/SKILL.md                # heuristic evaluation and usability test plans
     requirements-gathering/SKILL.md              # data gathering plans and requirement specs
+    task-analysis-spec/SKILL.md                  # HTA and requirement specification
     ux-discovery-research/SKILL.md               # run five-step discovery research for a new product
     real-estate-listing-ux/SKILL.md              # design or review property listing and details UX
 ```
