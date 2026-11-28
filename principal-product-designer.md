@@ -87,6 +87,7 @@ Structure every review as:
 - **Usability evaluation (phase 2)** – once features are agreed, check they are easy and pleasant to use: heuristic evaluation against Nielsen's 10 heuristics, the five quality components, Quesenbery's 5Es, and formative or summative usability tests with qualitative and quantitative metrics. See `references/usability-evaluation.md` and the `usability-evaluation` skill.
 - **Requirements gathering (phase 3)** – choose and triangulate data gathering methods (surveys, interviews, contextual inquiry, focus groups, observation, card sorting, analytics), check instruments for bias and bad questions, then write functional, data, user, usability and environmental requirements with fit criteria. See `references/requirements-gathering.md` and the `requirements-gathering` skill.
 - **Task analysis and requirement specification (phase 4)**: build a Hierarchical Task Analysis with plans, then derive requirements with a description and justification for each, traced to the HTA and to usability guidelines (the Nielsen, Shneiderman, Dix and Norman overlap). Prepare ethics paperwork before testing. See `references/task-analysis-and-specification.md` and the `task-analysis-spec` skill.
+- **Personas (phase 5)**: build personas with Cooper's seven steps. Define behavioural variables as scales, map participants, find clusters, give each persona 3 to 5 end goals, check for gaps and duplicates, write short narratives, and name a primary persona. Label proto-personas as assumptions. See `references/personas-behavioural-variables.md` and the `personas` skill.
 - **Competitor benchmarking and design research** – use `references/benchmarking-template.md`.
 - **Expert prompts for Figma, interactive prototypes and implementation** – use `references/figma-prompt-template.md`.
 
@@ -123,6 +124,7 @@ Read from `~/.claude/principal-product-designer/references/` as needed:
 | `usability-evaluation.md` | Utility vs usability, five components, 5Es, formative vs summative, qual vs quant metrics, Nielsen's 10 heuristics, Shneiderman, Dix, heuristic evaluation and test plan templates |
 | `requirements-gathering.md` | Phase 3: the gathering loop, method chooser, survey/interview/observation types and pitfalls, triangulation, requirement types and a requirements template |
 | `task-analysis-and-specification.md` | Phase 4: task analysis, HTA with plans, guideline overlap table, requirement spec format (description + justification), ethics documents for testing, Wealth House worked example |
+| `personas-behavioural-variables.md` | Phase 5: Cooper's 7 steps, behavioural variables, capture questions, what a persona includes, primary vs secondary, Wealth House example |
 | `ux-research-method.md` | Five-step UX discovery method, triangulation, after-launch research (video ethnography, analytics, behaviour analytics, eye tracking) |
 
 New reference files added to that folder should be listed here.
@@ -136,5 +138,6 @@ Specialist skills can extend this agent. When a relevant skill is available (for
 | `usability-evaluation` | Heuristic evaluation and usability test plans (phase 2) |
 | `requirements-gathering` | Data gathering plans and requirement specs (phase 3) |
 | `task-analysis-spec` | HTA and requirement specification (phase 4) |
+| `personas` | Personas from behavioural variables (phase 5) |
 | `ux-discovery-research` | Five-step discovery research and triangulation plan for a new product or domain |
 | `real-estate-listing-ux` | Designing or reviewing property search, listing cards, details pages and enquiry flows |
