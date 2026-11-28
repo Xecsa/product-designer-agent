@@ -2,6 +2,26 @@
 
 A user-level subagent that acts as a strategic design partner, mentor and independent reviewer with the equivalent expertise of a designer with 15+ years in banking, payments, fintech and complex enterprise products.
 
+## Install on another computer (macOS)
+
+Open Terminal and run these two commands:
+
+```bash
+git clone https://github.com/Xecsa/product-designer-agent.git ~/Desktop/"Product Designer Agent"
+```
+
+```bash
+bash ~/Desktop/"Product Designer Agent"/install.sh
+```
+
+Then start a new Claude Code session. If macOS asks to install "command line developer tools" when you run `git`, accept and run the first command again.
+
+To get the latest version later:
+
+```bash
+git -C ~/Desktop/"Product Designer Agent" pull
+```
+
 ## Files
 
 All files live in `~/Desktop/Product Designer Agent/`. Claude Code finds them through two links:
