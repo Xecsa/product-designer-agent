@@ -50,6 +50,8 @@ Do not rename or move the Desktop folder (or the agent file) without updating th
     personas-behavioural-variables.md            # Cooper's 7 steps, behavioural variables
     user-stories-backlog.md                      # themes, epics, stories, INVEST, UXI matrix
     scenarios-and-journeys.md                    # scenarios, scenario maps, journey maps
+    human-factors-and-design-rules.md            # memory, patterns, Norman, emotion, social, inclusion
+    prototyping-workflow.md                      # double diamond, IA, storylines, wireflow
     ux-research-method.md                        # five-step UX discovery, triangulation, after-launch research
   skills/
     usability-evaluation/SKILL.md                # heuristic evaluation and usability test plans
@@ -58,6 +60,8 @@ Do not rename or move the Desktop folder (or the agent file) without updating th
     personas/SKILL.md                            # personas from behavioural variables
     user-stories/SKILL.md                        # backlog from personas (phase 6)
     scenarios-journeys/SKILL.md                  # scenarios and journeys (phase 7)
+    design-rules/SKILL.md                        # human-factors design rules (phases 8, 10-14)
+    prototype-workflow/SKILL.md                  # research to prototype (phase 9)
     ux-discovery-research/SKILL.md               # run five-step discovery research for a new product
     real-estate-listing-ux/SKILL.md              # design or review property listing and details UX
 ```

@@ -58,3 +58,21 @@ Effective (accuracy, completeness) · Efficient (time) · Engaging (enjoyable; t
 - Metrics: completion, time on task, errors, clicks, SEQ after each task, SUS at the end, quotes
 - Script: welcome and consent, think-aloud practice, tasks, neutral probes ("What were you expecting?"), debrief
 - Analysis: issue log with severity, task success table, top quotes, recommendations tied to heuristics and components
+
+## Planning and running a test (weeks 19 and 21)
+
+- Kinds of evaluation: usability testing, inspection methods, theory-based predictive models, experiments. Formative (how to improve) vs summative (good enough? against standards or versions).
+- 4 Ws: why (can they use it, do they like it), what (simple prototype to final system), where (lab, field, remote), when (throughout).
+- Seven planning choices: (1) objectives and hypotheses; (2) participants: representative; 5 (Nielsen), 8 to 16 (usability.gov), more beats fewer; recruitment and ethics; (3) environment: lab (controlled, timed, logged) or field (natural, messier, more realistic); no lab is no excuse; (4) scenarios from personas; (5) representative tasks with success criteria; (6) questionnaires: pre (demographics), post-task (SEQ), final (SUS, SUMI, Likert, visual analogue), interview; (7) data and analysis.
+- Data: quantitative (time, errors, users making an error, completion) and qualitative (problems, thoughts, sayings, feelings). Think aloud (users go quiet when stuck) and cooperative evaluation probes ("What are you looking at now?", "What do you expect to happen?").
+- Analysis: mean, mode, percentage; quantify the qualitative by grouping problems per task and counting users; rate severity; note unmet needs and guideline violations; report per task; redesign.
+- Pitfalls: observer effects (make clear the system is tested, not them); don't make users designers; avoid "What else would you like?", "What's wrong with it?", "What did you like?". Eye tracking shows gaze.
+- Leave result tables empty until sessions run; never invent numbers.
+
+## Inspection methods (week 21)
+
+- Heuristic evaluation: specialists, not users; go through the interface several times against the heuristics, record each problem with its heuristic; 3 to 5 evaluators working individually, then merged. Severity: severe (can't continue), repeated (solvable but recurs), minor (irritation).
+- Cognitive walkthrough: imagine first-time use by exploration. Prepare prototype, users, tasks and the **correct action sequence**. At each step ask: right effect? action available? recognised as correct? feedback understood as progress? Tell success or failure stories, not yes/no. It does not test real users.
+- Write-up: feature, what the user is trying to do, problem, severity, fix.
+- Critique: experts find rule and consistency breaches, miss task-flow and knowledge problems, raise false alarms. Compare with testing: false positives (predicted, no trouble) and false negatives (missed by experts).
+- A one-evaluator pass is preliminary; say so.

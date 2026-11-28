@@ -15,7 +15,9 @@ Read first: `~/.claude/principal-product-designer/references/usability-evaluatio
 2. **Heuristic pass**: walk each flow on mobile and desktop against the 10 heuristics. Log location, heuristic, evidence, severity 0 to 4 and fix. Tag what you saw [Observed]; tag guesses about user impact [Assumption].
 3. **Score the five components**: learnability, efficiency, memorability, errors, satisfaction. Say which the evidence covers and which need testing.
 4. **Test plan**: 3 to 5 realistic tasks with scenarios, success criteria and metrics (completion, time on task, errors, clicks, SEQ, SUS), a think-aloud script with neutral probes, 5 participants per round.
-5. **Report**: issues ranked by severity × frequency, each tied to a heuristic and a component, with a recommended fix and how to verify it. Include qualitative quotes next to quantitative results.
+5. **Inspect (optional)**: add a cognitive walkthrough of the key task: correct action sequence, the four questions per step, success or failure stories. Use 3 to 5 evaluators for heuristic evaluation; label a single-evaluator pass as preliminary.
+6. **Plan with the seven choices**: objectives and hypotheses, participants, environment (lab, field or remote), scenarios, tasks, questionnaires (pre, post-task SEQ, final SUS), data and analysis. Avoid leading or wish-list questions.
+7. **Report**: issues ranked by severity × frequency, each tied to a heuristic and a component, with a recommended fix and how to verify it. Include qualitative quotes next to quantitative results.
 
 ## Quality bar
 

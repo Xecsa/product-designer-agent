@@ -10,6 +10,8 @@
 | `personas` | Personas from behavioural variables (phase 5) |
 | `user-stories` | Themes, epics, user stories, INVEST and UXI matrix (phase 6) |
 | `scenarios-journeys` | Scenarios, scenario maps, use cases and journey maps (phase 7) |
+| `design-rules` | Human-factors design rules: memory, patterns, Norman, emotion, social, inclusion (phases 8, 10 to 14) |
+| `prototype-workflow` | Navigation model, storylines, wireflow, fidelity plan (phase 9) |
 | `ux-discovery-research` | Five-step UX discovery research (UX, factors, understanding use, sources, what to look for) with triangulation |
 | `real-estate-listing-ux` | Property search, listing cards, details pages, enquiry flows for brokerage and portal sites |
 

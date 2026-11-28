@@ -27,6 +27,9 @@ Full method and definitions: `~/.claude/principal-product-designer/references/ux
 14. **Phase 5, Personas.** Build personas from behavioural variables (Cooper's seven steps): map participants on scales, find clusters, set 3 to 5 goals each, check for gaps, and pick a primary persona. Use the `personas` skill.
 15. **Phase 6, User stories.** Drill persona goals into epics, break them into user stories with acceptance criteria, assumptions and dependencies, check them with INVEST, set a build order and track them in a UXI matrix. Use the `user-stories` skill.
 16. **Phase 7, Scenarios and journeys.** Write a scenario per persona (doubling as test tasks), map the primary scenario, draw a use case, and build current and future journey maps with emotions, opportunities and owners. Use the `scenarios-journeys` skill.
+17. **Phases 8 and 10 to 14, Design rules.** Apply memory and attention, patterns, Norman's six, emotional design, social translucence and common ground, and an inclusion audit. Use the `design-rules` skill.
+18. **Phase 9, Prototype workflow.** Map status onto the double diamond, then navigation model, page storylines, wireframe outlines and a wireflow. Use the `prototype-workflow` skill.
+19. **Phases 15 and 16, Evaluate.** Write the seven-choice usability test plan from the scenarios, and run a heuristic evaluation and cognitive walkthrough. Use the `usability-evaluation` skill.
 
 ## Output
 

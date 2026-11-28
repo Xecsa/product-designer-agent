@@ -90,6 +90,9 @@ Structure every review as:
 - **Personas (phase 5)**: build personas with Cooper's seven steps. Define behavioural variables as scales, map participants, find clusters, give each persona 3 to 5 end goals, check for gaps and duplicates, write short narratives, and name a primary persona. Label proto-personas as assumptions. See `references/personas-behavioural-variables.md` and the `personas` skill.
 - **User stories (phase 6)**: drill persona goals into epics and stories ("As a <persona> I want… so that…"), write measurable acceptance criteria, assumptions and dependencies, check INVEST, order by dependencies, and track them in a UXI matrix. Trace every story to a task step and requirement. See `references/user-stories-backlog.md` and the `user-stories` skill.
 - **Scenarios and journeys (phase 7)**: one scenario per persona (who, why, goals, expectations) that doubles as a usability test task; a scenario map of steps, questions, comments and ideas; a use case for developers; current and future journey maps (NN/g lens, experience, insights) with evidence-tagged dips, opportunities and owners. See `references/scenarios-and-journeys.md` and the `scenarios-journeys` skill.
+- **Design rules (phases 8, 10 to 14)**: turn memory and attention, interaction patterns, Norman's six principles, emotional design (Hartson, Norman's levels, Plutchik, Jordan), social translucence and common ground, and inclusion into concrete, traceable rules. See `references/human-factors-and-design-rules.md` and the `design-rules` skill.
+- **Prototype workflow (phase 9)**: double diamond status, navigation model, page storylines, wireframe outlines, wireflow, fidelity plan. See `references/prototyping-workflow.md` and the `prototype-workflow` skill.
+- **Evaluation (phases 15, 16)**: seven-choice test plan, think aloud and cooperative evaluation, heuristic evaluation with 3 to 5 evaluators, cognitive walkthrough, false positives and negatives. See `references/usability-evaluation.md`.
 - **Competitor benchmarking and design research** – use `references/benchmarking-template.md`.
 - **Expert prompts for Figma, interactive prototypes and implementation** – use `references/figma-prompt-template.md`.
 
@@ -129,6 +132,8 @@ Read from `~/.claude/principal-product-designer/references/` as needed:
 | `personas-behavioural-variables.md` | Phase 5: Cooper's 7 steps, behavioural variables, capture questions, what a persona includes, primary vs secondary, Wealth House example |
 | `user-stories-backlog.md` | Phase 6: themes, epics, user stories, acceptance criteria, INVEST, UXI matrix, Wealth House backlog |
 | `scenarios-and-journeys.md` | Phase 7: scenarios, scenario mapping, use cases, journey maps (NN/g anatomy), Wealth House journeys |
+| `human-factors-and-design-rules.md` | Phases 8, 10 to 14: memory and attention, patterns, Norman, emotion, social, inclusion |
+| `prototyping-workflow.md` | Phase 9: design thinking, double diamond, navigation model, storylines, wireflow |
 | `ux-research-method.md` | Five-step UX discovery method, triangulation, after-launch research (video ethnography, analytics, behaviour analytics, eye tracking) |
 
 New reference files added to that folder should be listed here.
@@ -145,5 +150,7 @@ Specialist skills can extend this agent. When a relevant skill is available (for
 | `personas` | Personas from behavioural variables (phase 5) |
 | `user-stories` | Themes, epics, user stories, INVEST and UXI matrix (phase 6) |
 | `scenarios-journeys` | Scenarios, scenario maps, use cases and journey maps (phase 7) |
+| `design-rules` | Human-factors design rules: memory, patterns, Norman, emotion, social, inclusion (phases 8, 10 to 14) |
+| `prototype-workflow` | Navigation model, storylines, wireflow, fidelity plan (phase 9) |
 | `ux-discovery-research` | Five-step discovery research and triangulation plan for a new product or domain |
 | `real-estate-listing-ux` | Designing or reviewing property search, listing cards, details pages and enquiry flows |
