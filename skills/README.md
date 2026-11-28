@@ -1,0 +1,30 @@
+# Specialist skills for the Principal Product Designer
+
+No specialist skills are installed yet. Ideas for future skills:
+
+| Skill | Purpose |
+|---|---|
+| `atm-journey-review` | Deep review of ATM / self-service flows and physical-context constraints |
+| `credit-proposal-ux` | Customer and staff credit-proposal and lending journeys |
+| `corporate-approvals-review` | Entitlements, maker-checker and bulk-payment workflows |
+| `ux-writing-financial` | Financial microcopy, disclosures, error messages |
+| `accessibility-audit` | WCAG 2.2 AA audit of screens and prototypes |
+
+## How to add one
+
+1. Create `~/.claude/skills/<skill-name>/SKILL.md`:
+
+   ```markdown
+   ---
+   name: <skill-name>
+   description: When to use this skill, in one or two sentences.
+   ---
+
+   # <Skill title>
+   Instructions, checklists and output format.
+   ```
+
+2. Optional: put supporting files next to it in the same folder.
+3. To have the agent always load it, add it to the `skills:` list in `~/.claude/agents/principal-product-designer.md` frontmatter.
+
+Keep skills generic. Project-confidential material belongs in `<project>/.claude/design-context/`.
