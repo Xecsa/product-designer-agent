@@ -11,15 +11,17 @@ Full method and definitions: `~/.claude/principal-product-designer/references/ux
 
 ## Steps
 
-1. **Frame the product.** One sentence for the main user goal (e.g. "browse listings and view property details") and the business goal. Look at the current product if there is one and note what you observe, tagged [Observed].
-2. **Desk research.** Search for 3 to 6 reputable sources (industry bodies, regulators, benchmark studies). Fetch them and quote numbers exactly with links. Label proxy data (other countries, older years) as a stand-in. Never invent statistics or regulations.
-3. **Step 1, User experience board.** Six zones: who uses it, needs, values, abilities, limitations, business goals. Each note tagged.
-4. **Step 2, Factors.** Table: factor / what it means here / seen today / design response, for useful, usable, desirable, findable, accessible, credible, valuable.
-5. **Step 3, Understanding use.** Users and uses (needs, abilities, capabilities, interests, activities); environments (3 to 5 concrete settings of use); how findings will be captured and communicated.
-6. **Step 4, Sources of understanding.** A study plan with real users (method, with whom, what we learn), the general theories that apply and how, and 3 to 5 proto-personas marked [Assumption].
-7. **Step 5, What to look for.** Expected findings under the seven lenses, plus a problems → opportunities list.
-8. **Triangulation plan.** For the riskiest assumptions, name at least two methods that will confirm or refute each.
-9. **Implications.** Hypotheses for the core screens (as content hierarchy, not visual design), next steps and open questions for the client.
+1. **Frame the product.** One sentence for the main user goal (e.g. "browse listings and view property details") and the business goal, a problem statement [Assumption], the three questions users must be able to answer, and the primary journey in verbs. Look at the current product if there is one and note what you observe, tagged [Observed].
+2. **Analytics baseline (if the product is live).** Read its analytics for ~90 days, read-only, following "Analytics baseline review" in the method file: devices, countries, sources with bounce, entry pages, reach of listing/details/contact pages, conversion events. Present as KPI tiles, a reach chart and findings → implications. Use numbers as [Verified] and interpretations as [Assumption].
+3. **Desk research.** Search for 3 to 6 reputable sources (industry bodies, regulators, benchmark studies). Fetch them and quote numbers exactly with links. Label proxy data (other countries, older years) as a stand-in. Never invent statistics or regulations.
+4. **Step 1, User experience board.** Six zones: who uses it, needs, values, abilities, limitations, business goals. Each note tagged.
+5. **Step 2, Factors.** Table: factor / what it means here / seen today / design response, for useful, usable, desirable, findable, accessible, credible, valuable.
+6. **Step 3, Understanding use.** Users and uses (needs, abilities, capabilities, interests, activities); environments (3 to 5 concrete settings of use); how findings will be captured and communicated.
+7. **Step 4, Sources of understanding.** A study plan with real users (method, with whom, what we learn), the general theories that apply and how, and 3 to 5 proto-personas marked [Assumption], a competitor benchmark table, an interview question bank about real past episodes and 3 to 4 observation tasks with scenarios. Use the default sample sizes in the method file.
+8. **Step 5, What to look for.** Expected findings under the seven lenses, plus a problems → opportunities list and a hypotheses table (hypothesis / opportunity / how to validate).
+9. **Triangulation plan.** For the riskiest assumptions, name at least two methods that will confirm or refute each.
+10. **Implications.** Hypotheses for the core screens (as content hierarchy, not visual design), a search-first information architecture, next steps, research deliverables and open questions for the client.
+11. **Phase 2, Usability.** Once features are agreed, test whether they are easy and pleasant to use (Nielsen: useful vs usable; learnability, efficiency, memorability, errors, satisfaction).
 
 ## Output
 

@@ -68,7 +68,15 @@ Buy/Rent → location → budget and bedrooms → scan results → open a listin
 ## Metrics
 - Search → results → details click-through; details → enquiry conversion; enquiry by channel; time to first reply; saved listings and searches; drop-off on filters; share actions.
 
+## Patterns seen in brokerage-site analytics (generic, verify per site)
+- Most visits land on Home and few reach a property page when Home has no search: put search and listings on Home.
+- People visit Contact without viewing a property, so enquiries arrive without context: attach the listing and put contact on details pages.
+- Social traffic linked to Home bounces heavily: deep-link to the property.
+- `mailto:` forms record almost no submissions: send in place and add WhatsApp.
+- Mobile is usually the majority and leaves faster: mobile-first details page, gallery inline.
+
 ## Market notes (verify before use)
 - **Dubai (UAE)**: Dubai Land Department requires real estate ads to carry an advertising permit issued through the Trakheesi system and, since 24 April 2023, a Madmoun QR code that lets customers verify the ad is approved and whether the property has been sold or rented. Source: Government of Dubai Media Office, 18 April 2023, https://mediaoffice.ae/en/news/2023/april/18-04/dubai-land-department-barcode-check. Confirm current rules with the client.
 - **United States (buyer behaviour stand-in)**: NAR 2024 Profile of Home Buyers and Sellers: 43% of buyers' first step was looking at properties online; 51% found the home they bought through online search; 41% / 39% / 31% rated photos / detailed property information / floor plans "very useful"; 88% bought through an agent or broker; median buyer age 56. https://nar.realtor/sites/default/files/2024-11/2024-profile-of-home-buyers-and-sellers-highlights-11-04-2024_2.pdf
 - **Benchmark**: MeasuringU 2022 benchmark of five US listing sites found filter and sort usability problems on all five and common inaccurate/untrustworthy information; quality images and neighbourhood information were among the strongest drivers. https://measuringu.com/real-estate-benchmark-2022/
+- UAE portals set expectations: Bayut (filters, map, floor plans, saved properties, TruCheck verified listings: https://www.bayut.com/mybayut/trucheck-bayut-uae) and Property Finder (search alerts, Verified listings: https://www.propertyfinder.ae/blog/propertyfinder-ae-sets-industry-benchmarks-with-the-release-of-verified-listings). Only show a verification badge if it is independently backed (e.g. the DLD permit QR).
