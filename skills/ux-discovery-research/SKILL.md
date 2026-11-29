@@ -30,6 +30,7 @@ Full method and definitions: `~/.claude/principal-product-designer/references/ux
 17. **Phases 8 and 10 to 14, Design rules.** Apply memory and attention, patterns, Norman's six, emotional design, social translucence and common ground, and an inclusion audit. Use the `design-rules` skill.
 18. **Phase 9, Prototype workflow.** Map status onto the double diamond, then navigation model, page storylines, wireframe outlines and a wireflow. Use the `prototype-workflow` skill.
 19. **Phases 15 and 16, Evaluate.** Write the seven-choice usability test plan from the scenarios, and run a heuristic evaluation and cognitive walkthrough. Use the `usability-evaluation` skill.
+20. **Phase 17, Page spec.** Turn the research into a build list: one row per page or in-page state (including empty, sent and no-longer-available states and the staff CMS screen), with its main goal, the content it must have, the functionality it must have, MoSCoW priority, build wave from the story order, and the requirement or story IDs it traces to. Add one table of rules for every page (header, footer, language, accessibility, speed, interruptions, link previews, tracking) and list what is being removed. Tag anything without evidence [A] and design calls [R]; nothing goes in without a trace.
 
 ## Output
 
