@@ -1,6 +1,6 @@
 # Principal Product Designer — Claude Code subagent
 
-A user-level subagent that acts as a strategic design partner, mentor and independent reviewer with the equivalent expertise of a designer with 15+ years in banking, payments, fintech and complex enterprise products.
+A user-level subagent that acts as a strategic design partner, mentor and independent reviewer with the equivalent expertise of a designer with 15+ years in banking, payments, fintech, real estate and complex enterprise products.
 
 ## Install on another computer (macOS)
 
@@ -29,6 +29,8 @@ All files live in `~/Desktop/Product Designer Agent/`. Claude Code finds them th
 - `~/.claude/agents/principal-product-designer.md` → `~/Desktop/Product Designer Agent/principal-product-designer.md`
 - `~/.claude/principal-product-designer` → `~/Desktop/Product Designer Agent`
 
+`install.sh` also links each `skills/<name>/` folder into `~/.claude/skills/`.
+
 Do not rename or move the Desktop folder (or the agent file) without updating those links, or the agent stops loading.
 
 ```
@@ -41,7 +43,27 @@ Do not rename or move the Desktop folder (or the agent file) without updating th
     fintech-domains.md                           # retail, business, corporate, ATM, lending, payments checklists
     figma-prompt-template.md                     # prompts for Figma, prototypes, implementation
     benchmarking-template.md                     # competitor benchmarking method + evidence log
-  skills/                                        # notes on adding specialist skills
+    real-estate-domains.md                       # property search, listings, details pages, off-plan, rentals, trust
+    usability-evaluation.md                      # usability components, testing, Nielsen's heuristics
+    requirements-gathering.md                    # data gathering methods, requirement types
+    task-analysis-and-specification.md           # HTA, plans, requirement spec, ethics docs
+    personas-behavioural-variables.md            # Cooper's 7 steps, behavioural variables
+    user-stories-backlog.md                      # themes, epics, stories, INVEST, UXI matrix
+    scenarios-and-journeys.md                    # scenarios, scenario maps, journey maps
+    human-factors-and-design-rules.md            # memory, patterns, Norman, emotion, social, inclusion
+    prototyping-workflow.md                      # double diamond, IA, storylines, wireflow
+    ux-research-method.md                        # five-step UX discovery, triangulation, after-launch research
+  skills/
+    usability-evaluation/SKILL.md                # heuristic evaluation and usability test plans
+    requirements-gathering/SKILL.md              # data gathering plans and requirement specs
+    task-analysis-spec/SKILL.md                  # HTA and requirement specification
+    personas/SKILL.md                            # personas from behavioural variables
+    user-stories/SKILL.md                        # backlog from personas (phase 6)
+    scenarios-journeys/SKILL.md                  # scenarios and journeys (phase 7)
+    design-rules/SKILL.md                        # human-factors design rules (phases 8, 10-14)
+    prototype-workflow/SKILL.md                  # research to prototype (phase 9)
+    ux-discovery-research/SKILL.md               # run five-step discovery research for a new product
+    real-estate-listing-ux/SKILL.md              # design or review property listing and details UX
 ```
 
 Because it lives in `~/.claude/agents/`, the agent is available in every Claude Code project.
@@ -55,6 +77,8 @@ Ask Claude in any project, for example:
 - "Have the principal product designer benchmark how banks present payee verification results."
 - "Get the principal product designer to write a Figma prompt for an ATM cash-withdrawal flow."
 - "Mentor me: what's weak about my approach to the loan application flow?"
+- "Use the principal product designer to run UX discovery research for a real estate brokerage website."
+- "Review this property details page with the principal product designer."
 
 Claude may also call it automatically when a design decision or review is needed.
 
